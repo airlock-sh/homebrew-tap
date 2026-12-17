@@ -4,22 +4,22 @@
 class Airlock < Formula
   desc "Sandbox for local AI coding agents: containment, credential injection, audit"
   homepage "https://github.com/airlock-sh/airlock"
-  version "0.1.0"
+  version "0.1.1"
   license "Apache-2.0"
 
   on_macos do
-    url "https://github.com/airlock-sh/airlock/releases/download/v0.1.0/airlock-universal2-apple-darwin.tar.gz"
-    sha256 "456ed6add45ea4406d7259d9e556ce766675154bee30b409f506395d925223a0"
+    url "https://github.com/airlock-sh/airlock/releases/download/v0.1.1/airlock-universal2-apple-darwin.tar.gz"
+    sha256 "fc8eff87e8f39c08c23204537e5cc9d5f7b6e756aa714581cfef2e0f585b3138"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/airlock-sh/airlock/releases/download/v0.1.0/airlock-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "8ef541543a31698afe46654c9c6da240aa5a0cfd54e9413389c8b579e4ed9e40"
+      url "https://github.com/airlock-sh/airlock/releases/download/v0.1.1/airlock-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "eb010a869dbbb40d094a121143faa5444f91538250273a9dde52356839f07081"
     end
     on_arm do
-      url "https://github.com/airlock-sh/airlock/releases/download/v0.1.0/airlock-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "667e75dc0538afa402b357d26fd2c5cad184d24300d9d69f5b6d803091c3928a"
+      url "https://github.com/airlock-sh/airlock/releases/download/v0.1.1/airlock-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "6b723910f31a5cb80a129cd3e3fc5108016ed709048c5183e0eaa33201e59fae"
     end
   end
 
